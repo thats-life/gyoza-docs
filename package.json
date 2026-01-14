@@ -1,0 +1,37 @@
+{
+  "name": "@gyoza/docs",
+  "version": "0.1.0",
+  "description": "A Bun-powered documentation framework using HTMLRewriter",
+  "module": "src/index.ts",
+  "type": "module",
+  "bin": {
+    "gyoza-docs": "./src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./config": "./src/config.ts",
+    "./parser": "./src/html-parser.ts",
+    "./plugin": "./src/plugin.ts",
+    "./layout": "./src/layout.ts",
+    "./highlighter": "./src/highlighter.ts",
+    "./components": "./src/components/index.ts",
+    "./components/code-block": "./src/components/code-block.ts",
+    "./cli": "./src/cli.ts"
+  },
+  "scripts": {
+    "check": "bun tsc --noEmit",
+    "build": "bun build ./src/index.ts --outdir ./dist --target bun"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0",
+    "shiki": "^3.21.0"
+  },
+  "keywords": ["bun", "docs", "documentation", "htmlrewriter", "static-site", "cli"],
+  "license": "MIT"
+}
